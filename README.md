@@ -20,9 +20,12 @@ It processes HR application data and produces business-ready insights such as hi
 
 ## Architecture
 
+Raw HR Data → Bronze → Silver → Gold → Analytics
+
 * **Bronze**: Raw ingestion and standardization
 * **Silver**: Data cleaning and transformation
 * **Gold**: Business metrics and analytics
+* **Data Quality**: Validation and checks
 
 ---
 
@@ -37,3 +40,14 @@ It processes HR application data and produces business-ready insights such as hi
 
 * Databricks SQL
 * Delta Lake
+
+---
+
+## What Makes This Project Strong
+
+* Handles messy real-world HR data
+* Supports multi-client architecture
+* Uses incremental processing (MERGE)
+* Includes data quality validation
+* Implements star schema for BI
+  
